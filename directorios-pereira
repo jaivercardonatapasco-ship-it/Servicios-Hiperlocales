@@ -1,0 +1,5 @@
+directorio-pereira/
+├── index.html       # Estructura principal, buscador, filtros y modal de registro
+├── styles.css       # Diseño responsivo (Mobile-First), modo oscuro/limpio y tarjetas
+├── app.js           # Lógica de filtrado, generación de enlaces wa.me y validación
+└── tecnicos.json    # Base de datos inicial desacoplada (simula la respuesta de la API)
