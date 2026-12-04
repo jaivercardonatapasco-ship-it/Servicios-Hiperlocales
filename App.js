@@ -117,7 +117,7 @@ formTecnico.addEventListener("submit", (e) => {
   }
 
   // Envía la postulación directamente a tu WhatsApp de Administrador para revisión
-  const numeroAdmin = "573000000000"; // <-- REEMPLAZA AQUÍ CON TU NÚMERO DE WHATSAPP
+  const numeroAdmin = "3234279074"; // <-- REEMPLAZA AQUÍ CON TU NÚMERO DE WHATSAPP
   const mensajeAdmin = `Nueva postulación TécnicosYa Pereira:\n- Nombre: ${nombre}\n- Especialidad: ${especialidad}\n- Zona: ${barrio}\n- Celular: +57${telefono}\n- Servicios: ${descripcion}`;
 
   mensajeForm.style.color = "#4ade80";
