@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "nombre": "Carlos Andrés Gómez",
+    "especialidad": "Plomería",
+    "barrio": "Cuba / Álamos",
+    "telefono": "573104567890",
+    "verificado": true,
+    "calificacion": "4.9",
+    "descripcion": "Destape de cañerías, fugas ocultas, reparación de calentadores y grifería 24/7.",
+    "foto": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=200&q=80"
+  },
+  {
+    "id": 2,
+    "nombre": "Jhonatan Restrepo",
+    "especialidad": "Electricidad",
+    "barrio": "Centro / Circunvalar",
+    "telefono": "573129876543",
+    "verificado": true,
+    "calificacion": "4.8",
+    "descripcion": "Cortocircuitos, tableros eléctricos, instalación de duchas y luminarias LED.",
+    "foto": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=200&q=80"
+  },
+  {
+    "id": 3,
+    "nombre": "Héctor Fabio López",
+    "especialidad": "Cerrajería",
+    "barrio": "Dosquebradas / El Poblado",
+    "telefono": "573152345678",
+    "verificado": true,
+    "calificacion": "5.0",
+    "descripcion": "Apertura de puertas sin daño, cambio de guardas de seguridad y duplicado de llaves.",
+    "foto": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=200&q=80"
+  },
+  {
+    "id": 4,
+    "nombre": "Mauricio Cardona",
+    "especialidad": "Reparaciones",
+    "barrio": "Villa Olímpica / Belmonte",
+    "telefono": "573208765432",
+    "verificado": true,
+    "calificacion": "4.7",
+    "descripcion": "Instalación de soportes de TV, pintura, drywall, arreglo de puertas y mantenimiento general.",
+    "foto": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?auto=format&fit=crop&w=200&q=80"
+  }
+]
